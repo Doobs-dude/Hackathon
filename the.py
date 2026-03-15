@@ -143,7 +143,19 @@ def Initialise_UI():
         font=("Helvetica", 20),
         command=show_chat
     )
+
     button.pack(side="left", padx=10)
+
+    return_button = tk.Button(
+        chat_screen,
+        text="Return to Main Screen",
+        font=("Helvetica", 14),
+        command=lambda: main_screen.tkraise()
+    )
+
+    return_button.pack(pady=10)
+
+
 
     tk.Frame(main_screen, bg="white").pack(expand=True)
 
